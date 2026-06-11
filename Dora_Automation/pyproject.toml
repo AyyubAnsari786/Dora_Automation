@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "dora-automation"
+version = "0.1.0"
+description = "Dora Workflow Automation Dashboard"
+authors = ["K Ayyub Ansari <k.ayyub.ansari@example.com>"]
+readme = "README.md"
+packages = [
+  { include = "core" },
+  { include = "views" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+streamlit = "^1.35.0"
+pandas = "^2.0.0"
+plotly = "^5.18.0"
+openpyxl = "^3.1.0"
+streamlit-aggrid = "^0.4.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
